@@ -1,0 +1,342 @@
+[
+  {
+    "kind": "real",
+    "task": "peg-in-hole",
+    "method": "dagger",
+    "original": "视频\\真机\\peginhole\\2-11dagger.mp4",
+    "src": "videos/real/peg-in-hole/dagger.mp4",
+    "poster": "videos/real/peg-in-hole/dagger.webp",
+    "duration": 56.9,
+    "bytes": 2734536
+  },
+  {
+    "kind": "real",
+    "task": "peg-in-hole",
+    "method": "diffusion",
+    "original": "视频\\真机\\peginhole\\4-20-diffusion.mp4",
+    "src": "videos/real/peg-in-hole/diffusion.mp4",
+    "poster": "videos/real/peg-in-hole/diffusion.webp",
+    "duration": 78.07,
+    "bytes": 4439602
+  },
+  {
+    "kind": "real",
+    "task": "peg-in-hole",
+    "method": "ours",
+    "original": "视频\\真机\\peginhole\\tube-10-15-ours.mp4",
+    "src": "videos/real/peg-in-hole/ours.mp4",
+    "poster": "videos/real/peg-in-hole/ours.webp",
+    "duration": 47.1,
+    "bytes": 3553927
+  },
+  {
+    "kind": "real",
+    "task": "peg-in-hole",
+    "method": "residual_td3",
+    "original": "视频\\真机\\peginhole\\tube-4-13-residual.mp4",
+    "src": "videos/real/peg-in-hole/residual_td3.mp4",
+    "poster": "videos/real/peg-in-hole/residual_td3.webp",
+    "duration": 42.27,
+    "bytes": 3127675
+  },
+  {
+    "kind": "real",
+    "task": "peg-in-hole",
+    "method": "rlpd",
+    "original": "视频\\真机\\peginhole\\3-4-rlpd.mp4",
+    "src": "videos/real/peg-in-hole/rlpd.mp4",
+    "poster": "videos/real/peg-in-hole/rlpd.webp",
+    "duration": 12.47,
+    "bytes": 861393
+  },
+  {
+    "kind": "real",
+    "task": "tube-cleaning",
+    "method": "dagger",
+    "original": "视频\\真机\\tube\\dagger_sr80%.mp4",
+    "src": "videos/real/tube-cleaning/dagger.mp4",
+    "poster": "videos/real/tube-cleaning/dagger.webp",
+    "duration": 17.9,
+    "bytes": 1115021
+  },
+  {
+    "kind": "real",
+    "task": "tube-cleaning",
+    "method": "diffusion",
+    "original": "视频\\真机\\tube\\diffusion_sr40%(4-16).mp4",
+    "src": "videos/real/tube-cleaning/diffusion.mp4",
+    "poster": "videos/real/tube-cleaning/diffusion.webp",
+    "duration": 60.67,
+    "bytes": 2829931
+  },
+  {
+    "kind": "real",
+    "task": "tube-cleaning",
+    "method": "ours",
+    "original": "视频\\真机\\tube\\ours_sr(10-14).mp4",
+    "src": "videos/real/tube-cleaning/ours.mp4",
+    "poster": "videos/real/tube-cleaning/ours.webp",
+    "duration": 35.67,
+    "bytes": 2095748
+  },
+  {
+    "kind": "real",
+    "task": "tube-cleaning",
+    "method": "residual_td3",
+    "original": "视频\\真机\\tube\\residual_td3-3-11.mp4",
+    "src": "videos/real/tube-cleaning/residual_td3.mp4",
+    "poster": "videos/real/tube-cleaning/residual_td3.webp",
+    "duration": 28.23,
+    "bytes": 1797521
+  },
+  {
+    "kind": "real",
+    "task": "tube-cleaning",
+    "method": "rlpd",
+    "original": "视频\\真机\\tube\\rlpd_sr0%.mp4",
+    "src": "videos/real/tube-cleaning/rlpd.mp4",
+    "poster": "videos/real/tube-cleaning/rlpd.webp",
+    "duration": 9.83,
+    "bytes": 520573
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "dagger",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\dagger_14_20(70%)_10x.mp4",
+    "src": "videos/simulation/box-cleanup/dagger.mp4",
+    "poster": "videos/simulation/box-cleanup/dagger.webp",
+    "duration": 23.93,
+    "bytes": 1577738
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "diffusion",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\diffusion_8_20(40%)_10x.mp4",
+    "src": "videos/simulation/box-cleanup/diffusion.mp4",
+    "poster": "videos/simulation/box-cleanup/diffusion.webp",
+    "duration": 26.63,
+    "bytes": 2065434
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "ours",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\ours_20_20(100%)_10x.mp4",
+    "src": "videos/simulation/box-cleanup/ours.mp4",
+    "poster": "videos/simulation/box-cleanup/ours.webp",
+    "duration": 14.77,
+    "bytes": 1025199
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "residual_td3",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\residual_td3_13_20(65%).mp4",
+    "src": "videos/simulation/box-cleanup/residual_td3.mp4",
+    "poster": "videos/simulation/box-cleanup/residual_td3.webp",
+    "duration": 222.97,
+    "bytes": 5154724
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "residual_td3_vbc",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\residual_PBC_18_20(90%)_10x.mp4",
+    "src": "videos/simulation/box-cleanup/residual_td3_vbc.mp4",
+    "poster": "videos/simulation/box-cleanup/residual_td3_vbc.webp",
+    "duration": 18.83,
+    "bytes": 1329245
+  },
+  {
+    "kind": "simulation",
+    "task": "box-cleanup",
+    "method": "rlpd",
+    "original": "视频\\仿真\\page_video\\boxcleanup\\rlpd_19_20(95%)_10x.mp4",
+    "src": "videos/simulation/box-cleanup/rlpd.mp4",
+    "poster": "videos/simulation/box-cleanup/rlpd.webp",
+    "duration": 21.57,
+    "bytes": 1445808
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "dagger",
+    "original": "视频\\仿真\\page_video\\lift\\dagger_15_20_75%_15X.mp4",
+    "src": "videos/simulation/lift/dagger.mp4",
+    "poster": "videos/simulation/lift/dagger.webp",
+    "duration": 27.77,
+    "bytes": 905010
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "diffusion",
+    "original": "视频\\仿真\\page_video\\lift\\pretrained_14_20_70%_20X.mp4",
+    "src": "videos/simulation/lift/diffusion.mp4",
+    "poster": "videos/simulation/lift/diffusion.webp",
+    "duration": 25.87,
+    "bytes": 762422
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "ours",
+    "original": "视频\\仿真\\page_video\\lift\\residual_td3_vbc_stage_17_20_85%_15X.mp4",
+    "src": "videos/simulation/lift/ours.mp4",
+    "poster": "videos/simulation/lift/ours.webp",
+    "duration": 27.13,
+    "bytes": 855193
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "residual_td3",
+    "original": "视频\\仿真\\page_video\\lift\\residual_td3_18_20_90%_15X.mp4",
+    "src": "videos/simulation/lift/residual_td3.mp4",
+    "poster": "videos/simulation/lift/residual_td3.webp",
+    "duration": 24.1,
+    "bytes": 815447
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "residual_td3_vbc",
+    "original": "视频\\仿真\\page_video\\lift\\residual_td3_vbc_17_20_85%_15X.mp4",
+    "src": "videos/simulation/lift/residual_td3_vbc.mp4",
+    "poster": "videos/simulation/lift/residual_td3_vbc.webp",
+    "duration": 30.17,
+    "bytes": 957725
+  },
+  {
+    "kind": "simulation",
+    "task": "lift",
+    "method": "rlpd",
+    "original": "视频\\仿真\\page_video\\lift\\rlpd_17_20_85%_15X.mp4",
+    "src": "videos/simulation/lift/rlpd.mp4",
+    "poster": "videos/simulation/lift/rlpd.webp",
+    "duration": 26.17,
+    "bytes": 876341
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "dagger",
+    "original": "视频\\仿真\\page_video\\peginhole\\dagger_3_20(15%)_20X.mp4",
+    "src": "videos/simulation/peg-in-hole/dagger.mp4",
+    "poster": "videos/simulation/peg-in-hole/dagger.webp",
+    "duration": 36.83,
+    "bytes": 992489
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "diffusion",
+    "original": "视频\\仿真\\page_video\\peginhole\\diffsuion_0_20(0%)_20X.mp4",
+    "src": "videos/simulation/peg-in-hole/diffusion.mp4",
+    "poster": "videos/simulation/peg-in-hole/diffusion.webp",
+    "duration": 24.0,
+    "bytes": 832161
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "ours",
+    "original": "视频\\仿真\\page_video\\peginhole\\ours_10_20(50%)_20x.mp4",
+    "src": "videos/simulation/peg-in-hole/ours.mp4",
+    "poster": "videos/simulation/peg-in-hole/ours.webp",
+    "duration": 29.63,
+    "bytes": 835285
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "residual_td3",
+    "original": "视频\\仿真\\page_video\\peginhole\\residual_td3_3_20(15%)_10x.mp4",
+    "src": "videos/simulation/peg-in-hole/residual_td3.mp4",
+    "poster": "videos/simulation/peg-in-hole/residual_td3.webp",
+    "duration": 73.63,
+    "bytes": 1706428
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "residual_td3_vbc",
+    "original": "视频\\仿真\\page_video\\peginhole\\residual_PBC_7_20(35%)_20X.mp4",
+    "src": "videos/simulation/peg-in-hole/residual_td3_vbc.mp4",
+    "poster": "videos/simulation/peg-in-hole/residual_td3_vbc.webp",
+    "duration": 33.5,
+    "bytes": 921579
+  },
+  {
+    "kind": "simulation",
+    "task": "peg-in-hole",
+    "method": "rlpd",
+    "original": "视频\\仿真\\page_video\\peginhole\\rpld_0%_20X.mp4",
+    "src": "videos/simulation/peg-in-hole/rlpd.mp4",
+    "poster": "videos/simulation/peg-in-hole/rlpd.webp",
+    "duration": 60.0,
+    "bytes": 2797393
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "dagger",
+    "original": "视频\\仿真\\page_video\\threading\\dagger_8_20(40%)_10X.mp4",
+    "src": "videos/simulation/threading/dagger.mp4",
+    "poster": "videos/simulation/threading/dagger.webp",
+    "duration": 26.1,
+    "bytes": 1455444
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "diffusion",
+    "original": "视频\\仿真\\page_video\\threading\\diffusion_5_20(25%)_10X.mp4",
+    "src": "videos/simulation/threading/diffusion.mp4",
+    "poster": "videos/simulation/threading/diffusion.webp",
+    "duration": 27.8,
+    "bytes": 1623918
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "ours",
+    "original": "视频\\仿真\\page_video\\threading\\ours_12_20(60%)_10x.mp4",
+    "src": "videos/simulation/threading/ours.mp4",
+    "poster": "videos/simulation/threading/ours.webp",
+    "duration": 23.87,
+    "bytes": 1107430
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "residual_td3",
+    "original": "视频\\仿真\\page_video\\threading\\residual_td3_3_20(15%).mp4",
+    "src": "videos/simulation/threading/residual_td3.mp4",
+    "poster": "videos/simulation/threading/residual_td3.webp",
+    "duration": 279.75,
+    "bytes": 5219122
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "residual_td3_vbc",
+    "original": "视频\\仿真\\page_video\\threading\\residual_td3_VBC_6_20(30%)_10x.mp4",
+    "src": "videos/simulation/threading/residual_td3_vbc.mp4",
+    "poster": "videos/simulation/threading/residual_td3_vbc.webp",
+    "duration": 25.87,
+    "bytes": 1192193
+  },
+  {
+    "kind": "simulation",
+    "task": "threading",
+    "method": "rlpd",
+    "original": "视频\\仿真\\page_video\\threading\\rpld_0_10X.mp4",
+    "src": "videos/simulation/threading/rlpd.mp4",
+    "poster": "videos/simulation/threading/rlpd.webp",
+    "duration": 29.97,
+    "bytes": 1181623
+  }
+]
