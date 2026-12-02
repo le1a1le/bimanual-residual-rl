@@ -74,3 +74,20 @@ document.querySelectorAll('[data-figure]').forEach(button=>button.addEventListen
 }));
 document.getElementById('close-dialog').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+
+// Publication metadata intentionally stays blank until supplied by the authors.
+const copyCitation = document.getElementById('copy-citation');
+copyCitation.addEventListener('click', async () => {
+ const text = document.getElementById('citation-text').textContent;
+ const status = document.getElementById('citation-status');
+ try {
+  await navigator.clipboard.writeText(text);
+  status.textContent = 'BibTeX draft copied. Publication details are still to be added.';
+ } catch {
+  const range = document.createRange();
+  range.selectNodeContents(document.getElementById('citation-text'));
+  const selection = window.getSelection();
+  selection.removeAllRanges(); selection.addRange(range);
+  status.textContent = 'Draft selected. Copy it with your keyboard.';
+ }
+});

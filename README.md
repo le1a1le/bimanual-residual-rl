@@ -43,3 +43,17 @@ Repository: https://github.com/le1a1le/bimanual-residual-rl
 - 原有 ChatGPT Sites 地址与此仓库是两个独立部署。完成迁移后建议以本仓库为日常维护来源，避免两个副本各自修改。
 - 页面和视频会随公开网站向访客提供；研究训练代码不在此包内。
 - GitHub Pages 官方说明：https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+
+
+## 2026-12-02 内容更新
+
+当前论文来源：工作区 `latex-RAL/manuscript_TASE.pdf`（同名 TeX 核对摘要、表格和图注）。网站的 `dist/assets/paper.pdf` 是该 PDF 的原样副本。
+
+- 标题采用蓝到青绿渐变，页面样式参考 BEE；四个仿真任务与两个真机任务在桌面端同一行展示。
+- `dist/assets/robot-platform.webp` 对应论文 Fig. 5（源素材 `image7.png`），置于真机视频之前。
+- `simulation-results.webp` 对应源素材 `tase_fig8.png`；`ablation-results.webp` 对应 `image10.png`。
+- `pbc-analysis.webp` 对应 `tase_fig9_3x2.png`；`replay-analysis.webp` 对应 `tase_fig10_3x2.png`；`execution-efficiency.webp` 对应 `tase_fig12.png`。
+- 真机照片、成功率图与扰动恢复图取自当前论文素材。实验结果保留四个切换页，合成图使用紧凑版式并支持点击放大。
+- Citation 在 `dist/index.html` 的 `#citation` 内。标题已填入；作者、年份、arXiv 编号与 URL 保持空白。预印本上线后在此补充即可，复制按钮会自动复制更新后的内容。
+
+修改图表时同步核对图片、表格、图注和分析文字；不要用视频文件名中的成功率替换论文统计。更新后的样式与图片使用版本参数，避免访客继续读取旧缓存。
