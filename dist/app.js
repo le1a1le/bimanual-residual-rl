@@ -7,7 +7,7 @@ const taskList = [
 ];
 const methodList = {
  baseline:[['diffusion','Diffusion Policy'],['dagger','DAgger'],['rlpd','RLPD'],['ours','Ours']],
- ablation:[['residual_td3','Residual TD3'],['residual_td3_vbc','Residual TD3 + VBC'],['ours','Ours']],
+ ablation:[['residual_td3','Residual TD3'],['residual_td3_vbc','Residual TD3 + PBC'],['ours','Ours']],
  real:[['diffusion','Diffusion Policy'],['dagger','DAgger'],['rlpd','RLPD'],['residual_td3','Residual TD3'],['ours','Ours']]
 };
 function element(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;}
